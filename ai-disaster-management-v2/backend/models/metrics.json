@@ -1,0 +1,173 @@
+{
+  "risk_model": {
+    "samples": 6000,
+    "train_size": 4800,
+    "test_size": 1200,
+    "accuracy": 0.9808,
+    "report": {
+      "Normal": {
+        "precision": 0.9825918762088974,
+        "recall": 0.9980353634577603,
+        "f1-score": 0.9902534113060428,
+        "support": 509.0
+      },
+      "Flood": {
+        "precision": 0.972972972972973,
+        "recall": 0.980544747081712,
+        "f1-score": 0.9767441860465116,
+        "support": 257.0
+      },
+      "Wildfire": {
+        "precision": 0.9877300613496932,
+        "recall": 0.9817073170731707,
+        "f1-score": 0.9847094801223242,
+        "support": 164.0
+      },
+      "Storm": {
+        "precision": 0.9647058823529412,
+        "recall": 0.9010989010989011,
+        "f1-score": 0.9318181818181818,
+        "support": 91.0
+      },
+      "Earthquake": {
+        "precision": 0.9886363636363636,
+        "recall": 0.9720670391061452,
+        "f1-score": 0.9802816901408451,
+        "support": 179.0
+      },
+      "accuracy": 0.9808333333333333,
+      "macro avg": {
+        "precision": 0.9793274313041737,
+        "recall": 0.9666906735635379,
+        "f1-score": 0.9727613898867812,
+        "support": 1200.0
+      },
+      "weighted avg": {
+        "precision": 0.980779327908966,
+        "recall": 0.9808333333333333,
+        "f1-score": 0.9806837283245468,
+        "support": 1200.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        508,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        252,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        161,
+        1,
+        0
+      ],
+      [
+        2,
+        5,
+        0,
+        82,
+        2
+      ],
+      [
+        2,
+        0,
+        1,
+        2,
+        174
+      ]
+    ],
+    "labels": [
+      "Normal",
+      "Flood",
+      "Wildfire",
+      "Storm",
+      "Earthquake"
+    ],
+    "feature_importance": {
+      "temperature": 0.066,
+      "humidity": 0.1865,
+      "wind_kmh": 0.0994,
+      "rain_24h": 0.2229,
+      "rain_3d": 0.1895,
+      "quake_mag": 0.2358
+    }
+  },
+  "text_model": {
+    "samples": 333,
+    "test_accuracy": 1.0,
+    "unseen_sentences": 12,
+    "unseen_accuracy": 0.9167,
+    "unseen_details": [
+      {
+        "text": "The river burst its banks overnight and our ground floor is under water",
+        "true": "Flood",
+        "pred": "Flood"
+      },
+      {
+        "text": "Rescue teams are using boats because the whole lane is flooded",
+        "true": "Flood",
+        "pred": "Flood"
+      },
+      {
+        "text": "Smoke is rising from the hillside, the forest is burning badly",
+        "true": "Wildfire",
+        "pred": "Wildfire"
+      },
+      {
+        "text": "Flames are racing through the dry bushes behind our house",
+        "true": "Wildfire",
+        "pred": "Wildfire"
+      },
+      {
+        "text": "Everything shook for almost a minute, then the building cracked",
+        "true": "Earthquake",
+        "pred": "None"
+      },
+      {
+        "text": "Felt a strong tremor, people are standing outside on the road",
+        "true": "Earthquake",
+        "pred": "Earthquake"
+      },
+      {
+        "text": "Cyclone warning, powerful winds ripped the roof off our shop",
+        "true": "Storm",
+        "pred": "Storm"
+      },
+      {
+        "text": "A violent gale knocked down trees all over the neighbourhood",
+        "true": "Storm",
+        "pred": "Storm"
+      },
+      {
+        "text": "Going to the gym after college, then dinner with friends",
+        "true": "None",
+        "pred": "None"
+      },
+      {
+        "text": "Cannot believe how good this biryani is",
+        "true": "None",
+        "pred": "None"
+      },
+      {
+        "text": "Watching a match tonight, what a wonderful game",
+        "true": "None",
+        "pred": "None"
+      },
+      {
+        "text": "Sunny morning, perfect day to study at the library",
+        "true": "None",
+        "pred": "None"
+      }
+    ]
+  }
+}

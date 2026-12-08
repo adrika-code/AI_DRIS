@@ -1,0 +1,4 @@
+# OPTIONAL - enables the accurate AI image recognition (CLIP model, ~600 MB one-time download)
+# Install with:  pip install -r requirements-clip.txt
+torch
+transformers>=4.40
